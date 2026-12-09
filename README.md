@@ -10,6 +10,10 @@ builds that produce an artifact.
 > Türkçe: Oyun ve uygulama geliştiriyorum. Prototipten yayına kadar tüm hattı kendim kuruyorum —
 > Godot/Unity tarafında oyun, web tarafında React/TypeScript, otomasyon tarafında Python ve Node.
 
+**Start here** — [play Cafe Rush for 60 seconds](https://engincanklmci.github.io/cafe-rush/) ·
+[browse the bilingual portfolio](https://engincanklmci.github.io) ·
+[run gitfit on your own profile](https://github.com/engincanklmci/gitfit)
+
 ---
 
 ## What I am working on
@@ -50,5 +54,15 @@ builds that produce an artifact.
   tells you to configure eleven things.
 
 ---
+
+## Thirty seconds, on you
+
+```bash
+npx github:engincanklmci/gitfit your-username
+```
+
+`gitfit` scores a GitHub profile the way a hiring manager reads it — nine weighted
+checks, a ranked fix list, and exit codes you can gate in CI. It reads public data
+only, needs no install, and the whole tool is one file you can argue with.
 
 📫 [LinkedIn](https://www.linkedin.com/in/engincanklmci/) · 🌐 [engincanklmci.github.io](https://engincanklmci.github.io) · 📍 İstanbul / Türkiye
