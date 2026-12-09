@@ -29,7 +29,6 @@ builds that produce an artifact.
 | [**smart-planner**](https://github.com/engincanklmci/smart-planner) | Multi-tenant booking + CRM SaaS | Node · Supabase · Vercel · WhatsApp API | — |
 | [**aura-daily-flow**](https://github.com/engincanklmci/aura-daily-flow) | Client-side daily health tracker | React · Vite · Tailwind · Recharts | [demo](https://aura-healthtracker.vercel.app) |
 | [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile and fixes it | Node (no deps) | — |
-| [**prime-digital-website**](https://github.com/engincanklmci/prime-digital-website) | Agency site with an SEO/perf toolchain | React · Vite · PWA | [demo](https://prime-web-uhdv.vercel.app) |
 
 ## Toolbelt
 
@@ -52,4 +51,4 @@ builds that produce an artifact.
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/engincanklmci/) · 🌐 [Prime Digital](https://prime-web-uhdv.vercel.app) · 📍 Gaziosmanpaşa / İstanbul
+📫 [LinkedIn](https://www.linkedin.com/in/engincanklmci/) · 🌐 [engincanklmci.github.io](https://engincanklmci.github.io) · 📍 İstanbul / Türkiye
