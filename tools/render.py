@@ -90,6 +90,12 @@ def graphql(query: str, variables=None):
 
 # No `from` argument: the default window is exactly what GitHub's own profile page
 # reports as "contributions in the last year", so the card cannot drift from it.
+#
+# Token scope matters here, which is why the scheduled workflow is the renderer of record.
+# The Actions token can only see public activity, so it reports the same number a visitor
+# sees on the profile graph. A local run with a broad user token reads higher, because
+# private repositories count towards it. Regenerate locally to check a layout, then leave
+# the committed assets to CI rather than publishing a figure nobody can verify.
 CALENDAR = """
 {
   user(login: "%s") {
@@ -198,8 +204,7 @@ def footer(w, h, text):
 # ------------------------------------------------------------------ stats card
 
 def render_stats(data):
-    cal = data["cal"]
-    user, repos = data["user"], data["repos"]
+    cal, repos = data["cal"], data["repos"]
     stars = sum(r["stargazers_count"] for r in repos)
     forks = sum(r["forks_count"] for r in repos)
     loc = sum(v for r in repos for v in r["langs"].values())
@@ -211,7 +216,7 @@ def render_stats(data):
     tiles = [
         ("contributions", human(cal["contributionCalendar"]["totalContributions"]), AMBER, "last 12 months"),
         ("commits", human(cal["totalCommitContributions"]), CREAM, "authored"),
-        ("repos", str(user["public_repos"]), CREAM, "public"),
+        ("repos", str(len(repos)), CREAM, "featured"),
         ("stars", str(stars), AMBER, f"{forks} forks"),
         ("releases", str(releases), CREAM, "tagged"),
         ("code", human(loc), CREAM, "bytes, public"),

@@ -12,15 +12,17 @@ on:
   schedule:
     - cron: '17 4 * * *'   # daily, off-peak, not on the hour
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'tools/**'
-      - '.github/workflows/assets.yml'
+    inputs:
+      reason:
+        description: why this refresh
+        required: false
+        default: manual
 
 permissions:
   contents: write
 
+# Queue rather than cancel: a run that is killed halfway can leave a generated commit
+# stranded on the runner, and the daily cron has no reason to hurry.
 concurrency:
   group: assets
   cancel-in-progress: false
@@ -28,50 +30,43 @@ concurrency:
 jobs:
   assets:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
-      - name: badge chips and tech tiles (offline, deterministic)
-        run: python3 tools/badges.py
-
-      - name: stats, contribution snake, languages, milestones (from the GitHub API)
+      - name: build every card, tile and PNG fallback
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/render.py
-
-      - name: rasterise the static fallbacks next to each SVG
-        run: |
-          CHROME=""
-          for c in google-chrome google-chrome-stable chromium chromium-browser; do
-            if command -v "$c" >/dev/null 2>&1; then CHROME="$c"; break; fi
-          done
-          if [ -z "$CHROME" ]; then
-            echo "no headless browser on this runner; keeping the committed PNG fallbacks"
-            exit 0
-          fi
-          set -- banner 1600 360 snake 916 218 stats 880 268 languages 880 300 milestones 1208 158
-          while [ "$#" -ge 3 ]; do
-            n="$1"; w="$2"; h="$3"; shift 3
-            "$CHROME" --headless --disable-gpu --force-prefers-reduced-motion \
-              --default-background-color=151514ff --window-size="$w,$h" --hide-scrollbars \
-              --screenshot="assets/$n.png" "file://$GITHUB_WORKSPACE/assets/$n.svg" >/dev/null 2>&1 \
-              || echo "warning: could not rasterise $n"
-          done
-          ls -la assets/*.png
-
-      - name: nothing broken, nothing private
-        run: python3 tools/verify.py
+        run: bash tools/build-assets.sh
 
       - name: commit only if something actually moved
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "engincanklmci"
           git config user.email "217628379+engincanklmci@users.noreply.github.com"
-          git add assets
-          if git diff --cached --quiet; then
-            echo "assets already current; nothing to commit"
-            exit 0
-          fi
-          git diff --cached --stat
-          git commit -m "chore(assets): refresh profile cards from the GitHub API"
-          git pull --rebase --autostash origin main
-          git push origin HEAD:main
+
+          # These files are pure output, so a rejected push is never a merge problem:
+          # drop the local commit, resync to origin/main, regenerate from the API, retry.
+          # No rebase, no conflict markers, no force-push.
+          for attempt in 1 2 3; do
+            git add assets
+            if git diff --cached --quiet; then
+              echo "assets already current; nothing to commit"
+              exit 0
+            fi
+            git diff --cached --stat
+            git commit -m "chore(assets): refresh profile cards from the GitHub API"
+            if git push origin HEAD:main; then
+              echo "landed refreshed assets on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt): resyncing to origin/main and re-rendering"
+            git fetch origin main
+            git reset --hard origin/main
+            bash tools/build-assets.sh
+          done
+          echo "::error::could not land the asset refresh in 3 attempts"
+          exit 1

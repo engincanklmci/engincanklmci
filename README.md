@@ -77,10 +77,12 @@ shipped at [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases)
 The numbers on these four cards are not typed by hand. They are rendered into this repository by
 [`.github/workflows/assets.yml`](https://github.com/engincanklmci/engincanklmci/actions/workflows/assets.yml) on a schedule and committed as
 plain SVG files, so the page never depends on a badge service that can rate-limit or go down.
+They count public activity only — the same figure you see on the contributions graph — and the
+repository tiles describe the projects this page actually showcases.
 
 <div align="center">
-  <img src="assets/snake.svg" width="100%" alt="Contribution graph for the last twelve months showing 171 contributions, with an animated snake walking the grid">
-  <img src="assets/stats.svg" width="100%" alt="Statistics card: 171 contributions, 148 commits, 10 public repositories, 2 stars, 11 releases, 779.3k bytes of public code, a 2-day streak and 2 active years">
+  <img src="assets/snake.svg" width="100%" alt="Contribution graph for the last twelve months, one column per week, with an animated snake walking the grid">
+  <img src="assets/stats.svg" width="100%" alt="Statistics card: contributions, commits, featured repositories, stars, tagged releases, bytes of public code, current streak and active years">
   <img src="assets/languages.svg" width="100%" alt="Language breakdown across the featured repositories: JavaScript 67.8 percent, HTML 13.4 percent, CSS 10.5 percent, PLpgSQL 8.3 percent">
   <img src="assets/milestones.svg" width="100%" alt="Milestones: 5 MIT-licensed repositories, 4 zero-dependency tools, 11 tagged releases, 5 repositories with CI, 2 live on GitHub Pages, 18 months on GitHub">
 </div>
