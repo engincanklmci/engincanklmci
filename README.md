@@ -30,11 +30,11 @@ builds that produce an artifact.
 | Project | What it is | Stack | Live |
 |---|---|---|---|
 | [**cafe-rush**](https://github.com/engincanklmci/cafe-rush) | Finished arcade game, zero dependencies | HTML5 Canvas · WebAudio · JS | [play](https://engincanklmci.github.io/cafe-rush/) |
-| [**Spor / IRON JOURNAL**](https://github.com/engincanklmci/Spor) | Strength training log, 28k LOC, CI → APK | React · TypeScript · Capacitor · Supabase | — |
+| [**Spor / IRON JOURNAL**](https://github.com/engincanklmci/Spor) | Strength training log, 30k+ LOC, CI → APK | React · TypeScript · Capacitor · Supabase | — |
 | [**smart-planner**](https://github.com/engincanklmci/smart-planner) | Multi-tenant booking + CRM SaaS | Node · Supabase · Vercel · WhatsApp API | — |
 | [**aura-daily-flow**](https://github.com/engincanklmci/aura-daily-flow) | Client-side daily health tracker | React · Vite · Tailwind · Recharts | [demo](https://aura-healthtracker.vercel.app) |
 | [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile and fixes it | Node (no deps) | [v1.1.0](https://github.com/engincanklmci/gitfit/releases) |
-| [**readmefit**](https://github.com/engincanklmci/readmefit) | Scores any README /100, ranks the fixes, gates CI | Node (no deps) | [v1.0.1](https://github.com/engincanklmci/readmefit/releases/tag/v1.0.1) |
+| [**readmefit**](https://github.com/engincanklmci/readmefit) | Scores any README /100, ranks the fixes, gates CI | Node (no deps) | [v1.0.3](https://github.com/engincanklmci/readmefit/releases) |
 | [**shiplog**](https://github.com/engincanklmci/shiplog) | Turns a git log into a CHANGELOG you would ship | Node (no deps) | [v1.0.0](https://github.com/engincanklmci/shiplog/releases/tag/v1.0.0) |
 
 ## Toolbelt
