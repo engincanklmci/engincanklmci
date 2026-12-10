@@ -32,8 +32,9 @@ and the CI that keeps them honest. Everything below is a repository you can clon
 
 ## Featured
 
-Seven public repositories, and only the ones that do something when you run them. Two are
-playable in a browser right now; three are command-line tools you can paste into your own CI.
+Ten repositories are public; seven are listed here, and only the ones that do something when
+you run them. Two are playable in a browser right now; three are command-line tools you can
+paste into your own CI.
 
 ### ☕ Cafe Rush — the flagship
 
