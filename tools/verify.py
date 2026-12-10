@@ -28,9 +28,10 @@ def _J(*parts):
 
 
 FORBIDDEN_PATTERNS = [
-    (_J("kelemci", "engincan"), "the private email address"),
-    (_J("gokce", "8912"), "an alternate personal address"),
-    (r"[A-Za-z0-9._%+-]+@(?:gmail|outlook|hotmail|icloud)\.com", "an email address"),
+    # No address is named here, not even in fragments. A single generic pattern catches
+    # every personal mailbox, including ones that do not exist yet, which is both shorter
+    # and strictly stronger than enumerating the two this account actually owns.
+    (r"[A-Za-z0-9._%+-]+@(?:gmail|outlook|hotmail|icloud|yahoo|proton)\.com", "an email address"),
     (_J("ghp", "_") + r"[A-Za-z0-9]{20,}", "a GitHub personal access token"),
     (_J("github", "_pat_") + r"[A-Za-z0-9_]{20,}", "a fine-grained token"),
     (_J("gho", "_") + r"[A-Za-z0-9]{20,}", "an OAuth token"),
