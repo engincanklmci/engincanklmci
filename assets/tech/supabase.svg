@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="30" viewBox="0 0 110 30" role="img" aria-label="Supabase">
+<title>Supabase</title>
+<rect width="110" height="30" fill="#1e1a16"/>
+<rect x=".5" y=".5" width="109" height="29" fill="none" stroke="#e5e1d8" stroke-opacity=".16"/>
+<g transform="translate(12 9) scale(1)"><path d="M7 1.5 3.5 7H6l-1 4.5L9.5 6H7z" fill="#7fb069"/></g>
+<text x="34" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e5e1d8" fill-opacity=".88">Supabase</text>
+</svg>

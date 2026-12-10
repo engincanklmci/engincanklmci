@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="30" viewBox="0 0 87 30" role="img" aria-label="Godot">
+<title>Godot</title>
+<rect width="87" height="30" fill="#1e1a16"/>
+<rect x=".5" y=".5" width="86" height="29" fill="none" stroke="#e5e1d8" stroke-opacity=".16"/>
+<g transform="translate(12 9) scale(1)"><path d="M6 2 10 4v6L6 12 2 10V4z M6 2v4m4-2-4 2-4-2m4 6V6" fill="none" stroke="#dd4a4a" stroke-width="1.2"/></g>
+<text x="34" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e5e1d8" fill-opacity=".88">Godot</text>
+</svg>

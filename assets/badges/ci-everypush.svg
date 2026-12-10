@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="ci: every push">
+<title>ci: every push</title>
+<rect width="138" height="34" fill="#151514"/>
+<rect x="0" y="0" width="138" height="34" fill="none" stroke="#e5e1d8" stroke-opacity=".2"/>
+<rect x="0" y="0" width="3" height="34" fill="#4a6b8a"/>
+<rect x="35" y="0" width="1" height="34" fill="#e5e1d8" fill-opacity=".18"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+<text x="11" y="21.5" fill="#e5e1d8" fill-opacity=".62">ci</text>
+<circle cx="44" cy="17.0" r="3.2" fill="#4a6b8a"/>
+<text x="52" y="21.5" fill="#4a6b8a">every push</text>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+name: assets
+
+# The cards on the profile README are rendered here and committed into this repository.
+# Nothing on the page points at a live badge service, so nothing can rate-limit, go down,
+# or show a visitor a broken image because a third party had a bad afternoon.
+#
+# Rendered by tools/render.py (stdlib only) from the GitHub REST + GraphQL APIs using the
+# runner's own ephemeral token. If the API is unreachable the script leaves the previously
+# committed SVGs in place and exits 0, so a bad run degrades to a stale card, never a red X.
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # daily, off-peak, not on the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/**'
+      - '.github/workflows/assets.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: assets
+  cancel-in-progress: false
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: badge chips and tech tiles (offline, deterministic)
+        run: python3 tools/badges.py
+
+      - name: stats, contribution snake, languages, milestones (from the GitHub API)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/render.py
+
+      - name: rasterise the static fallbacks next to each SVG
+        run: |
+          CHROME=""
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do
+            if command -v "$c" >/dev/null 2>&1; then CHROME="$c"; break; fi
+          done
+          if [ -z "$CHROME" ]; then
+            echo "no headless browser on this runner; keeping the committed PNG fallbacks"
+            exit 0
+          fi
+          set -- banner 1600 360 snake 916 218 stats 880 268 languages 880 300 milestones 1208 158
+          while [ "$#" -ge 3 ]; do
+            n="$1"; w="$2"; h="$3"; shift 3
+            "$CHROME" --headless --disable-gpu --force-prefers-reduced-motion \
+              --default-background-color=151514ff --window-size="$w,$h" --hide-scrollbars \
+              --screenshot="assets/$n.png" "file://$GITHUB_WORKSPACE/assets/$n.svg" >/dev/null 2>&1 \
+              || echo "warning: could not rasterise $n"
+          done
+          ls -la assets/*.png
+
+      - name: nothing broken, nothing private
+        run: python3 tools/verify.py
+
+      - name: commit only if something actually moved
+        run: |
+          git config user.name "engincanklmci"
+          git config user.email "217628379+engincanklmci@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "assets already current; nothing to commit"
+            exit 0
+          fi
+          git diff --cached --stat
+          git commit -m "chore(assets): refresh profile cards from the GitHub API"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

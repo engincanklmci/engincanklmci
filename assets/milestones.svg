@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1208" height="158" viewBox="0 0 1208 158" role="img" aria-label="Verified milestones for engincanklmci">
+<title>Verified milestones for engincanklmci</title>
+
+<rect width="1208" height="158" fill="#151514"/>
+<rect x=".5" y=".5" width="1207" height="157" fill="none" stroke="#e5e1d8" stroke-opacity=".22"/>
+<rect width="1208" height="3" fill="#e8b04b"/>
+<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.6" fill="#e5e1d8" fill-opacity=".92">MILESTONES / COUNTED, NOT CLAIMED</text>
+<text x="1186" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".38">upstate interactive</text>
+<g transform="translate(22 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#e8b04b" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">MIT</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e8b04b">5 repos</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">licensed clean</text>
+</g>
+<g transform="translate(218 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#7fb069" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">0 DEPS</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#7fb069">4 tools</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">nothing to install</text>
+</g>
+<g transform="translate(414 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#e5e1d8" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">RELEASES</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e5e1d8">11 tagged</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">shipped, not sketched</text>
+</g>
+<g transform="translate(610 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#4a6b8a" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">CI</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#4a6b8a">5 repos</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">quality on every push</text>
+</g>
+<g transform="translate(806 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#dd4a4a" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">LIVE</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#dd4a4a">2 on Pages</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">playable in a browser</text>
+</g>
+<g transform="translate(1002 52)">
+<rect width="184" height="92" fill="#241f1a"/>
+<path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
+<rect width="184" height="2" fill="#e5e1d8" fill-opacity=".8"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">SINCE</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e5e1d8">18 months</text>
+<text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">2 active years · 2 stars</text>
+</g>
+</svg>

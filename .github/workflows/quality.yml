@@ -1,0 +1,60 @@
+name: quality
+
+# The profile README is the one repository that is pure marketing, so it is the one that
+# needs the hardest checks: no personal data, no private client brands, no claims that the
+# API does not back up. Same shape as the quality.yml in cafe-rush, gitfit, readmefit and
+# shiplog — a job named quality, read-only permissions, and a README scored by the sibling tool.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: the generators stay standard-library only
+        run: |
+          python3 -m py_compile tools/render.py tools/badges.py tools/verify.py
+          for f in tools/*.py; do
+            case "$f" in */verify.py) continue;; esac
+            mods=$(python3 - "$f" <<'PY'
+          import ast, sys
+          tree = ast.parse(open(sys.argv[1]).read())
+          names = set()
+          for node in ast.walk(tree):
+              if isinstance(node, ast.Import):
+                  names.update(a.name.split('.')[0] for a in node.names)
+              elif isinstance(node, ast.ImportFrom) and node.module and node.level == 0:
+                  names.add(node.module.split('.')[0])
+          print(" ".join(sorted(names)))
+          PY
+            )
+            echo "$f imports: $mods"
+            extra=$(echo "$mods" | tr ' ' '\n' | grep -vE '^(json|os|re|sys|urllib|datetime|xml|verify|__future__)$' || true)
+            if [ -n "$extra" ]; then
+              echo "third-party dependency appeared in $f: $extra — the runner must need no pip install"
+              exit 1
+            fi
+          done
+
+      - name: every svg must parse and every reference must resolve
+        run: python3 tools/verify.py
+
+      - name: the retired timer copy must not come back
+        run: |
+          if grep -riE '60[- _]sec' README.md assets/*.svg .github/workflows/*.yml tools/*.py; then
+            echo "that phrasing was removed as inaccurate; do not reintroduce it"
+            exit 1
+          fi
+          echo "clean"
+
+      - name: score the README with the sibling tool
+        run: npx github:engincanklmci/readmefit . --quiet --min 90
