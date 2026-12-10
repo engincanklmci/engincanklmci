@@ -12,7 +12,8 @@ builds that produce an artifact.
 
 **Start here** — [play Cafe Rush for 60 seconds](https://engincanklmci.github.io/cafe-rush/) ·
 [browse the bilingual portfolio](https://engincanklmci.github.io) ·
-[run gitfit on your own profile](https://github.com/engincanklmci/gitfit)
+[run gitfit on your own profile](https://github.com/engincanklmci/gitfit) ·
+[score your README](https://github.com/engincanklmci/readmefit)
 
 ---
 
@@ -32,7 +33,9 @@ builds that produce an artifact.
 | [**Spor / IRON JOURNAL**](https://github.com/engincanklmci/Spor) | Strength training log, 28k LOC, CI → APK | React · TypeScript · Capacitor · Supabase | — |
 | [**smart-planner**](https://github.com/engincanklmci/smart-planner) | Multi-tenant booking + CRM SaaS | Node · Supabase · Vercel · WhatsApp API | — |
 | [**aura-daily-flow**](https://github.com/engincanklmci/aura-daily-flow) | Client-side daily health tracker | React · Vite · Tailwind · Recharts | [demo](https://aura-healthtracker.vercel.app) |
-| [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile and fixes it | Node (no deps) | — |
+| [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile and fixes it | Node (no deps) | [v1.1.0](https://github.com/engincanklmci/gitfit/releases) |
+| [**readmefit**](https://github.com/engincanklmci/readmefit) | Scores any README /100, ranks the fixes, gates CI | Node (no deps) | [v1.0.1](https://github.com/engincanklmci/readmefit/releases/tag/v1.0.1) |
+| [**shiplog**](https://github.com/engincanklmci/shiplog) | Turns a git log into a CHANGELOG you would ship | Node (no deps) | [v1.0.0](https://github.com/engincanklmci/shiplog/releases/tag/v1.0.0) |
 
 ## Toolbelt
 
@@ -58,11 +61,17 @@ builds that produce an artifact.
 ## Thirty seconds, on you
 
 ```bash
-npx github:engincanklmci/gitfit your-username
+npx github:engincanklmci/gitfit your-username        # audit the profile
+npx github:engincanklmci/readmefit . --min 85        # audit the README
+npx github:engincanklmci/shiplog . --dry-run         # audit the release notes
 ```
 
 `gitfit` scores a GitHub profile the way a hiring manager reads it — nine weighted
 checks, a ranked fix list, and exit codes you can gate in CI. It reads public data
 only, needs no install, and the whole tool is one file you can argue with.
+
+`readmefit` does the same for a README, and `shiplog` turns a git log into a
+CHANGELOG whose dry run is byte-identical to what it writes. All three are MIT,
+offline by design, and each repo runs them against itself on every push.
 
 📫 [LinkedIn](https://www.linkedin.com/in/engincanklmci/) · 🌐 [engincanklmci.github.io](https://engincanklmci.github.io) · 📍 İstanbul / Türkiye
