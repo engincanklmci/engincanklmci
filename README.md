@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" width="100%" alt="Upstate Interactive banner: the studio mark, the wordmark UPSTATE INTERACTIVE, and the line solo game developer and full-stack engineer in Istanbul">
 </div>
 
-**Built solo, shipped whole.** One person, one pipeline: two playable games, three developer CLIs
+**Built solo, shipped whole.** One person, one pipeline: three playable games, three developer CLIs
 and the CI that keeps them honest. Everything below is a repository you can clone, run and argue with.
 
 <div align="center">
@@ -23,7 +23,8 @@ and the CI that keeps them honest. Everything below is a repository you can clon
 > Node. Grafiklerin tamamı bu deponun kendi Actions iş akışında üretilir; dış rozet servisi
 > kullanılmaz.
 
-**Start here** — [play LAMPLIGHT in your browser](https://engincanklmci.github.io/lamplight/) ·
+**Start here** — [play KEYRING in your browser](https://engincanklmci.github.io/keyring/) ·
+[play LAMPLIGHT in your browser](https://engincanklmci.github.io/lamplight/) ·
 [play Cafe Rush in your browser](https://engincanklmci.github.io/cafe-rush/) ·
 [browse the bilingual portfolio](https://engincanklmci.github.io) ·
 [run gitfit on your own profile](https://github.com/engincanklmci/gitfit)
@@ -32,11 +33,40 @@ and the CI that keeps them honest. Everything below is a repository you can clon
 
 ## Featured
 
-Twelve repositories are public; nine are listed here, and only the ones that do something when
-you run them. Three open in a browser right now; three are command-line tools you can paste into
+Thirteen repositories are public; ten are listed here, and only the ones that do something when
+you run them. Four open in a browser right now; three are command-line tools you can paste into
 your own CI.
 
-### 🔥 LAMPLIGHT — the newest
+### 🎹 KEYRING — the newest
+
+<div align="center">
+  <a href="https://engincanklmci.github.io/keyring/">
+    <img src="https://raw.githubusercontent.com/engincanklmci/keyring/main/docs/play.png" width="760" alt="KEYRING gameplay: four concentric lanes of note pills travelling a dark ring toward a strike mark at the bottom, with score, combo and bar counters above">
+  </a>
+</div>
+
+A piano you play by tapping a ring. Four registers orbit one strike mark; a tap where a key crosses
+it plays that note, so **the music you hear is the music you are playing**. Six original pieces are
+composed at load from fixed seeds — no MIDI, no audio files, no note tables — and the piano itself is
+synthesised on `AudioContext` with string resonance and a shared reverb tail.
+
+Three misses collapse a piece, and every 100 clean keys opens an encore that doubles the score. Eight
+ranks from `Sight-reader` to `Kapellmeister` are tuned against measured clean runs, and the hall of
+fame is a nickname board: one name, stored on the device, no account and no server.
+
+```bash
+curl -O https://raw.githubusercontent.com/engincanklmci/keyring/main/index.html && open index.html
+```
+
+The release pass is a headless-Chrome harness, not a vibe check: five viewports, a bot that strikes
+every key of all six pieces at its exact beat, 44 px tap-target floor, computed contrast per theme,
+and the rank ladder mapped back onto the scores the bot actually reached.
+
+[▶ Play the live demo](https://engincanklmci.github.io/keyring/) ·
+[source](https://github.com/engincanklmci/keyring) ·
+[CHANGELOG](https://github.com/engincanklmci/keyring/blob/main/CHANGELOG.md)
+
+### 🔥 LAMPLIGHT — the one-button original
 
 <div align="center">
   <a href="https://engincanklmci.github.io/lamplight/">
@@ -106,6 +136,7 @@ shipped at [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases)
 
 | Project | What it is | Stack | Ship |
 |---|---|---|---|
+| [**keyring**](https://github.com/engincanklmci/keyring) | Ring-tap piano: six seeded pieces, synthesised audio, one offline file | HTML5 Canvas · WebAudio · JS | [▶ play](https://engincanklmci.github.io/keyring/) · [v1.0.0](https://github.com/engincanklmci/keyring/releases/tag/v1.0.0) |
 | [**lamplight**](https://github.com/engincanklmci/lamplight) | One-button warmth arcade, zero assets, headless-tested difficulty | HTML5 Canvas · WebAudio · JS | [▶ play](https://engincanklmci.github.io/lamplight/) · [itch](https://engincanklmci.itch.io/lamplight) |
 | [**cafe-rush**](https://github.com/engincanklmci/cafe-rush) | Finished arcade game, zero dependencies, one file | HTML5 Canvas · WebAudio · JS | [▶ play](https://engincanklmci.github.io/cafe-rush/) · [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases) |
 | [**cozy-arcade-sfx**](https://github.com/engincanklmci/cozy-arcade-sfx) | 24 procedural arcade/cozy UI sounds as 16-bit WAV, from a deterministic generator | Python · WebAudio | [free on itch](https://engincanklmci.itch.io/cozy-arcade-sfx) |
