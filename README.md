@@ -106,7 +106,7 @@ shipped at [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases)
 | [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile the way a hiring manager reads it | Node (no deps) | [v1.1.0](https://github.com/engincanklmci/gitfit/releases) |
 | [**readmefit**](https://github.com/engincanklmci/readmefit) | Scores any README /100, ranks the fixes, gates CI | Node (no deps) | [v1.0.3](https://github.com/engincanklmci/readmefit/releases) |
 | [**shiplog**](https://github.com/engincanklmci/shiplog) | Turns a git log into a CHANGELOG you would actually ship | Node (no deps) | [v1.0.0](https://github.com/engincanklmci/shiplog/releases/tag/v1.0.0) |
-| [**engincanklmci.github.io**](https://github.com/engincanklmci.github.io) | Bilingual canvas-animated portfolio, zero dependencies | HTML5 Canvas · JS | [live](https://engincanklmci.github.io) |
+| [**engincanklmci.github.io**](https://github.com/engincanklmci/engincanklmci.github.io) | Bilingual canvas-animated portfolio, zero dependencies | HTML5 Canvas · JS | [live](https://engincanklmci.github.io) |
 | [**smart-planner**](https://github.com/engincanklmci/smart-planner) | Multi-tenant booking + CRM SaaS sold to real service businesses | Node · Supabase · Vercel · WhatsApp API | in production |
 | [**aura-daily-flow**](https://github.com/engincanklmci/aura-daily-flow) | Client-side daily health tracker, local-first | React · Vite · Tailwind · Recharts | [demo](https://aura-healthtracker.vercel.app) |
 
@@ -185,7 +185,6 @@ turns out to be stale, [open an issue](https://github.com/engincanklmci/engincan
 | 🐙 **GitHub** | [github.com/engincanklmci](https://github.com/engincanklmci) |
 | 🎮 **itch.io** | [engincanklmci.itch.io](https://engincanklmci.itch.io/) |
 | 🌐 **Portfolio** | [engincanklmci.github.io](https://engincanklmci.github.io) — bilingual EN/TR |
-| 💼 **LinkedIn** | [linkedin.com/in/engincanklmci](https://www.linkedin.com/in/engincanklmci/) |
 | 📍 **Where** | İstanbul / Türkiye · `Europe/Istanbul (UTC+3)` |
 
 ## License
