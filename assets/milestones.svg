@@ -11,7 +11,7 @@
 <path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
 <rect width="184" height="2" fill="#e8b04b" fill-opacity=".8"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">MIT</text>
-<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e8b04b">5 repos</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#e8b04b">6 repos</text>
 <text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">licensed clean</text>
 </g>
 <g transform="translate(218 52)">
@@ -35,7 +35,7 @@
 <path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
 <rect width="184" height="2" fill="#4a6b8a" fill-opacity=".8"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">CI</text>
-<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#4a6b8a">5 repos</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#4a6b8a">6 repos</text>
 <text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">quality on every push</text>
 </g>
 <g transform="translate(806 52)">
@@ -43,7 +43,7 @@
 <path d="M170 0h14v14z M0 78L14 92H0z" fill="#151514"/>
 <rect width="184" height="2" fill="#dd4a4a" fill-opacity=".8"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#e5e1d8" fill-opacity=".45">LIVE</text>
-<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#dd4a4a">2 on Pages</text>
+<text x="14" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="600" fill="#dd4a4a">3 on Pages</text>
 <text x="14" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".6">playable in a browser</text>
 </g>
 <g transform="translate(1002 52)">

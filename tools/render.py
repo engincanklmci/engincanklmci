@@ -41,8 +41,8 @@ import verify as _guard  # noqa: E402  (sibling module, same directory)
 
 # The repositories this profile features. Lower-cased; matched against the public repo list.
 FEATURED = {
-    "cafe-rush", "gitfit", "readmefit", "shiplog",
-    "engincanklmci.github.io", "smart-planner", "aura-daily-flow",
+    "cafe-rush", "lamplight", "gitfit", "readmefit", "shiplog",
+    "engincanklmci.github.io", "smart-planner", "aura-daily-flow", "cozy-arcade-sfx",
 }
 
 LEVELS = ["#1e1a16", "#4a3f2c", "#8a6a2c", "#c79138", "#e8b04b"]

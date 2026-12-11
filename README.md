@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" width="100%" alt="Upstate Interactive banner: the studio mark, the wordmark UPSTATE INTERACTIVE, and the line solo game developer and full-stack engineer in Istanbul">
 </div>
 
-**Built solo, shipped whole.** One person, one pipeline: a playable game, three developer CLIs
+**Built solo, shipped whole.** One person, one pipeline: two playable games, three developer CLIs
 and the CI that keeps them honest. Everything below is a repository you can clone, run and argue with.
 
 <div align="center">
@@ -23,8 +23,8 @@ and the CI that keeps them honest. Everything below is a repository you can clon
 > Node. Grafiklerin tamamı bu deponun kendi Actions iş akışında üretilir; dış rozet servisi
 > kullanılmaz.
 
-**Start here** — [play Cafe Rush in your browser](https://engincanklmci.github.io/cafe-rush/) ·
-[on itch.io](https://engincanklmci.itch.io/cafe-rush) ·
+**Start here** — [play LAMPLIGHT in your browser](https://engincanklmci.github.io/lamplight/) ·
+[play Cafe Rush in your browser](https://engincanklmci.github.io/cafe-rush/) ·
 [browse the bilingual portfolio](https://engincanklmci.github.io) ·
 [run gitfit on your own profile](https://github.com/engincanklmci/gitfit)
 
@@ -32,9 +32,44 @@ and the CI that keeps them honest. Everything below is a repository you can clon
 
 ## Featured
 
-Ten repositories are public; seven are listed here, and only the ones that do something when
-you run them. Two are playable in a browser right now; three are command-line tools you can
-paste into your own CI.
+Twelve repositories are public; nine are listed here, and only the ones that do something when
+you run them. Three open in a browser right now; three are command-line tools you can paste into
+your own CI.
+
+### 🔥 LAMPLIGHT — the newest
+
+<div align="center">
+  <a href="https://engincanklmci.github.io/lamplight/">
+    <img src="https://raw.githubusercontent.com/engincanklmci/lamplight/main/docs/preview.png" width="760" alt="LAMPLIGHT gameplay: a ring of ten lamps around a dark field, eight lit in amber, a flare travelling the ring, the centre reading 3.898 warmth, combo x53, ring 6">
+  </a>
+</div>
+
+One button again, opposite feel. A flare travels a ring of unlit lamps; you press while it is
+passing the lamp that is primed. Light the whole ring and it grows — and the warmth you are
+collecting **is** the timer, so every good press buys the run a little more life.
+
+The reason it exists is the constraint: it was built for the
+[AI Browser Game Jam 6](https://itch.io/jam/ai-jam-6), and a single file has to carry the art
+direction too, because there is no asset pipeline to hide behind. The theme is therefore a data
+object — nouns, verbs and palette in one `SKIN` literal — so a reskin is an edit, not a rewrite.
+
+The difficulty curve is a measurement, not a feeling. The game exposes `window.__probe()`,
+`window.__autoTick()` and `window.__game`, and a headless Chrome harness plays it with an
+autopilot whose aim is configurable:
+
+| Autopilot | Result at 26 s |
+|---|---|
+| Skilled (fires at 45% of the window) | ring 7, 4 993 warmth, 45 lamps lit, combo x57, 11.94 s left |
+| Early presser (fires past the window) | ring 1, 0 lamps lit, score 0, out before 21 s |
+
+Two profiles, because a curve with only one end is not a curve. The skilled run still *ends* — the
+timer drains faster than perfect play refunds it by roughly ring 7 — and the bad run scores exactly
+zero, so the game cannot be won by mashing. Re-run it yourself with `node tools/test-lamplight.cjs`.
+
+[▶ Play the live demo](https://engincanklmci.github.io/lamplight/) ·
+[itch.io release](https://engincanklmci.itch.io/lamplight) ·
+[source](https://github.com/engincanklmci/lamplight) ·
+[devlog: how the curve was measured](https://engincanklmci.itch.io/lamplight/devlog/1849645/the-difficulty-curve-is-a-headless-chrome-run-not-a-feeling)
 
 ### ☕ Cafe Rush — the flagship
 
@@ -65,7 +100,9 @@ shipped at [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases)
 
 | Project | What it is | Stack | Ship |
 |---|---|---|---|
+| [**lamplight**](https://github.com/engincanklmci/lamplight) | One-button warmth arcade, zero assets, headless-tested difficulty | HTML5 Canvas · WebAudio · JS | [▶ play](https://engincanklmci.github.io/lamplight/) · [itch](https://engincanklmci.itch.io/lamplight) |
 | [**cafe-rush**](https://github.com/engincanklmci/cafe-rush) | Finished arcade game, zero dependencies, one file | HTML5 Canvas · WebAudio · JS | [▶ play](https://engincanklmci.github.io/cafe-rush/) · [v1.1.1](https://github.com/engincanklmci/cafe-rush/releases) |
+| [**cozy-arcade-sfx**](https://github.com/engincanklmci/cozy-arcade-sfx) | 24 procedural arcade/cozy UI sounds as 16-bit WAV, from a deterministic generator | Python · WebAudio | [free on itch](https://engincanklmci.itch.io/cozy-arcade-sfx) |
 | [**gitfit**](https://github.com/engincanklmci/gitfit) | CLI that audits a GitHub profile the way a hiring manager reads it | Node (no deps) | [v1.1.0](https://github.com/engincanklmci/gitfit/releases) |
 | [**readmefit**](https://github.com/engincanklmci/readmefit) | Scores any README /100, ranks the fixes, gates CI | Node (no deps) | [v1.0.3](https://github.com/engincanklmci/readmefit/releases) |
 | [**shiplog**](https://github.com/engincanklmci/shiplog) | Turns a git log into a CHANGELOG you would actually ship | Node (no deps) | [v1.0.0](https://github.com/engincanklmci/shiplog/releases/tag/v1.0.0) |
@@ -84,8 +121,8 @@ repository tiles describe the projects this page actually showcases.
 <div align="center">
   <img src="assets/snake.svg" width="100%" alt="Contribution graph for the last twelve months, one column per week, with an animated snake walking the grid">
   <img src="assets/stats.svg" width="100%" alt="Statistics card: contributions, commits, featured repositories, stars, tagged releases, bytes of public code, current streak and active years">
-  <img src="assets/languages.svg" width="100%" alt="Language breakdown across the featured repositories: JavaScript 67.8 percent, HTML 13.4 percent, CSS 10.5 percent, PLpgSQL 8.3 percent">
-  <img src="assets/milestones.svg" width="100%" alt="Milestones: 5 MIT-licensed repositories, 4 zero-dependency tools, 11 tagged releases, 5 repositories with CI, 2 live on GitHub Pages, 18 months on GitHub">
+  <img src="assets/languages.svg" width="100%" alt="Language breakdown across the featured repositories: HTML 61.8 percent, JavaScript 28.4 percent, CSS 4.4 percent, PLpgSQL 3.4 percent, Python 2.0 percent, 1.9M bytes total">
+  <img src="assets/milestones.svg" width="100%" alt="Milestones: 6 MIT-licensed repositories, 4 zero-dependency tools, 11 tagged releases, 6 repositories with CI, 3 live on GitHub Pages, 18 months on GitHub">
 </div>
 
 ## Quick start: thirty seconds, on you
