@@ -92,8 +92,8 @@ autopilot whose aim is configurable:
 
 | Autopilot | Result |
 |---|---|
-| Skilled, polled from Node (~16 ms) | ring 6–7, 3 984–5 350 warmth, combo x45–x62, ~12 s left |
-| Skilled, polled every animation frame | ring 8, 6 654–6 940 warmth, 58 lamps, combo x72, timer hits exactly 0 |
+| Skilled, polled from Node (~16 ms) | ring 7, 4 631–5 187 warmth, 45 lamps, combo x57, ~12 s left |
+| Skilled, polled every animation frame | ring 8, 6 853–7 028 warmth, 58–59 lamps, combo x72, timer reaches 0 |
 | Early presser (fires past the window) | ring 1, 0 lamps lit, score 0, out before 21 s |
 
 Two aim profiles, because a curve with only one end is not a curve — and the middle row is the
