@@ -40,13 +40,16 @@ your own CI.
 
 <div align="center">
   <a href="https://engincanklmci.github.io/lamplight/">
-    <img src="https://raw.githubusercontent.com/engincanklmci/lamplight/main/docs/preview.png" width="760" alt="LAMPLIGHT gameplay: a ring of ten lamps around a dark field, eight lit in amber, a flare travelling the ring, the centre reading 3.898 warmth, combo x53, ring 6">
+    <img src="https://raw.githubusercontent.com/engincanklmci/lamplight/main/docs/preview.png" width="760" alt="LAMPLIGHT gameplay: a ring of ten lamps around a dark field, a flare travelling it, the centre reading 3 633 warmth, combo x53, ring 6">
   </a>
 </div>
 
 One button again, opposite feel. A flare travels a ring of unlit lamps; you press while it is
 passing the lamp that is primed. Light the whole ring and it grows — and the warmth you are
-collecting **is** the timer, so every good press buys the run a little more life.
+collecting **is** the timer, so every good press buys the run a little more life. Five flawless
+combo thresholds escalate into screen flash, shake, particle burst and an extra audio layer, and
+warmth buys one of six named titles — Matchstick to Sunkeeper — kept in a ten-run hall of fame that
+stays on the device and says so.
 
 The reason it exists is the constraint: it was built for the
 [AI Browser Game Jam 6](https://itch.io/jam/ai-jam-6), and a single file has to carry the art
@@ -57,14 +60,17 @@ The difficulty curve is a measurement, not a feeling. The game exposes `window._
 `window.__autoTick()` and `window.__game`, and a headless Chrome harness plays it with an
 autopilot whose aim is configurable:
 
-| Autopilot | Result at 26 s |
+| Autopilot | Result |
 |---|---|
-| Skilled (fires at 45% of the window) | ring 7, 4 993 warmth, 45 lamps lit, combo x57, 11.94 s left |
+| Skilled, polled from Node (~16 ms) | ring 6–7, 3 984–5 350 warmth, combo x45–x62, ~12 s left |
+| Skilled, polled every animation frame | ring 8, 6 654–6 940 warmth, 58 lamps, combo x72, timer hits exactly 0 |
 | Early presser (fires past the window) | ring 1, 0 lamps lit, score 0, out before 21 s |
 
-Two profiles, because a curve with only one end is not a curve. The skilled run still *ends* — the
-timer drains faster than perfect play refunds it by roughly ring 7 — and the bad run scores exactly
-zero, so the game cannot be won by mashing. Re-run it yourself with `node tools/test-lamplight.cjs`.
+Two aim profiles, because a curve with only one end is not a curve — and the middle row is the
+ceiling: a bot with perfect 60 Hz timing still cannot keep the run alive, it can only move the death
+from ring 7 to ring 8. The bad run scores exactly zero, so the game cannot be won by mashing. The
+range is quoted rather than one number because the harness is a real-time loop, not a replay.
+Re-run it yourself with `node tools/test-lamplight.cjs`.
 
 [▶ Play the live demo](https://engincanklmci.github.io/lamplight/) ·
 [itch.io release](https://engincanklmci.itch.io/lamplight) ·
