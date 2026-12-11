@@ -125,6 +125,17 @@ repository tiles describe the projects this page actually showcases.
   <img src="assets/milestones.svg" width="100%" alt="Milestones: 6 MIT-licensed repositories, 4 zero-dependency tools, 11 tagged releases, 6 repositories with CI, 3 live on GitHub Pages, 18 months on GitHub">
 </div>
 
+## Writing
+
+Notes from building the things above — measurements and dead ends, not tutorials.
+
+| Where | Post | What it answers |
+|---|---|---|
+| itch.io | [The difficulty curve is a headless Chrome run, not a feeling](https://engincanklmci.itch.io/lamplight/devlog/1849645/the-difficulty-curve-is-a-headless-chrome-run-not-a-feeling) | How LAMPLIGHT's two skill profiles were measured instead of tuned by ear |
+| itch.io | [One HTML file, zero assets: how Cafe Rush draws and sounds itself](https://engincanklmci.itch.io/cafe-rush/devlog/1849214/one-html-file-zero-assets-how-cafe-rush-draws-and-sounds-itself) | Where every sprite and every sound in a shipped game comes from if nothing is downloaded |
+| itch.io | [Animated itch covers without CSS: what actually costs the bytes](https://engincanklmci.itch.io/cafe-rush/devlog/1849380/animated-itch-covers-without-css-what-actually-costs-the-bytes) | Why the animated cover is a GIF and what it costs |
+| GitHub | [Cozy Arcade SFX build log](https://github.com/engincanklmci/cozy-arcade-sfx/blob/main/docs/DEVLOG.md) | Why peak-normalising 24 sounds still left them 7 dB apart, and a documentation error about my own constant |
+
 ## Quick start: thirty seconds, on you
 
 ```bash
