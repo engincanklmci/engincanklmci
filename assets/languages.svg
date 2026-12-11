@@ -7,32 +7,32 @@
 <text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.6" fill="#e5e1d8" fill-opacity=".92">LANGUAGES / FEATURED REPOS</text>
 <text x="858" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".38">upstate interactive</text>
 <circle cx="150" cy="168" r="66" fill="none" stroke="#1e1a16" stroke-width="30"/>
-<circle cx="150" cy="168" r="66" fill="none" stroke="#e8b04b" stroke-width="30" stroke-dasharray="256.27 158.42" stroke-dashoffset="-0.00" transform="rotate(-90 150 168)"/>
-<circle cx="150" cy="168" r="66" fill="none" stroke="#dd4a4a" stroke-width="30" stroke-dasharray="117.84 296.85" stroke-dashoffset="-256.27" transform="rotate(-90 150 168)"/>
-<circle cx="150" cy="168" r="66" fill="none" stroke="#4a6b8a" stroke-width="30" stroke-dasharray="18.06 396.63" stroke-dashoffset="-374.11" transform="rotate(-90 150 168)"/>
-<circle cx="150" cy="168" r="66" fill="none" stroke="#7fb069" stroke-width="30" stroke-dasharray="14.22 400.47" stroke-dashoffset="-392.17" transform="rotate(-90 150 168)"/>
-<circle cx="150" cy="168" r="66" fill="none" stroke="#f27d9f" stroke-width="30" stroke-dasharray="8.30 406.39" stroke-dashoffset="-406.39" transform="rotate(-90 150 168)"/>
-<text x="150" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#e5e1d8">1.9M</text>
+<circle cx="150" cy="168" r="66" fill="none" stroke="#e8b04b" stroke-width="30" stroke-dasharray="252.02 162.68" stroke-dashoffset="-0.00" transform="rotate(-90 150 168)"/>
+<circle cx="150" cy="168" r="66" fill="none" stroke="#dd4a4a" stroke-width="30" stroke-dasharray="121.89 292.80" stroke-dashoffset="-252.02" transform="rotate(-90 150 168)"/>
+<circle cx="150" cy="168" r="66" fill="none" stroke="#4a6b8a" stroke-width="30" stroke-dasharray="16.96 397.73" stroke-dashoffset="-373.90" transform="rotate(-90 150 168)"/>
+<circle cx="150" cy="168" r="66" fill="none" stroke="#7fb069" stroke-width="30" stroke-dasharray="13.35 401.34" stroke-dashoffset="-390.86" transform="rotate(-90 150 168)"/>
+<circle cx="150" cy="168" r="66" fill="none" stroke="#f27d9f" stroke-width="30" stroke-dasharray="10.48 404.21" stroke-dashoffset="-404.21" transform="rotate(-90 150 168)"/>
+<text x="150" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#e5e1d8">2M</text>
 <text x="150" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.2" fill="#e5e1d8" fill-opacity=".5">BYTES</text>
 <text x="300" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e5e1d8" fill-opacity=".85">HTML</text>
 <rect x="430" y="84" width="360" height="12" fill="#1e1a16"/>
-<rect x="430" y="84" width="222.5" height="12" fill="#e8b04b"/>
-<text x="804" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">61.8%</text>
+<rect x="430" y="84" width="218.8" height="12" fill="#e8b04b"/>
+<text x="804" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">60.8%</text>
 <text x="300" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e5e1d8" fill-opacity=".85">JavaScript</text>
 <rect x="430" y="116" width="360" height="12" fill="#1e1a16"/>
-<rect x="430" y="116" width="102.3" height="12" fill="#dd4a4a"/>
-<text x="804" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">28.4%</text>
+<rect x="430" y="116" width="105.8" height="12" fill="#dd4a4a"/>
+<text x="804" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">29.4%</text>
 <text x="300" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e5e1d8" fill-opacity=".85">CSS</text>
 <rect x="430" y="148" width="360" height="12" fill="#1e1a16"/>
-<rect x="430" y="148" width="15.7" height="12" fill="#4a6b8a"/>
-<text x="804" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">4.4%</text>
+<rect x="430" y="148" width="14.7" height="12" fill="#4a6b8a"/>
+<text x="804" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">4.1%</text>
 <text x="300" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e5e1d8" fill-opacity=".85">PLpgSQL</text>
 <rect x="430" y="180" width="360" height="12" fill="#1e1a16"/>
-<rect x="430" y="180" width="12.3" height="12" fill="#7fb069"/>
-<text x="804" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">3.4%</text>
+<rect x="430" y="180" width="11.6" height="12" fill="#7fb069"/>
+<text x="804" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">3.2%</text>
 <text x="300" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e5e1d8" fill-opacity=".85">Python</text>
 <rect x="430" y="212" width="360" height="12" fill="#1e1a16"/>
-<rect x="430" y="212" width="7.2" height="12" fill="#f27d9f"/>
-<text x="804" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">2.0%</text>
+<rect x="430" y="212" width="9.1" height="12" fill="#f27d9f"/>
+<text x="804" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e5e1d8" fill-opacity=".55">2.5%</text>
 <text x="22" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".42">byte totals from the GitHub languages API across the featured repositories</text>
 </svg>

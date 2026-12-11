@@ -10,14 +10,14 @@
 <rect width="200" height="62" fill="#1e1a16"/>
 <rect width="3" height="62" fill="#e8b04b"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#e5e1d8" fill-opacity=".5">contributions</text>
-<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e8b04b">181</text>
+<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e8b04b">128</text>
 <text x="186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".45">last 12 months</text>
 </g>
 <g transform="translate(234 58)">
 <rect width="200" height="62" fill="#1e1a16"/>
 <rect width="3" height="62" fill="#e5e1d8"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#e5e1d8" fill-opacity=".5">commits</text>
-<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e5e1d8">156</text>
+<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e5e1d8">101</text>
 <text x="186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".45">authored</text>
 </g>
 <g transform="translate(446 58)">
@@ -45,15 +45,15 @@
 <rect width="200" height="62" fill="#1e1a16"/>
 <rect width="3" height="62" fill="#e5e1d8"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#e5e1d8" fill-opacity=".5">code</text>
-<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e5e1d8">1.9M</text>
+<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e5e1d8">2M</text>
 <text x="186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".45">bytes, public</text>
 </g>
 <g transform="translate(446 158)">
 <rect width="200" height="62" fill="#1e1a16"/>
 <rect width="3" height="62" fill="#dd4a4a"/>
 <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.2" fill="#e5e1d8" fill-opacity=".5">streak</text>
-<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#dd4a4a">2</text>
-<text x="186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".45">best 2d</text>
+<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#dd4a4a">3</text>
+<text x="186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e5e1d8" fill-opacity=".45">best 3d</text>
 </g>
 <g transform="translate(658 158)">
 <rect width="200" height="62" fill="#1e1a16"/>
