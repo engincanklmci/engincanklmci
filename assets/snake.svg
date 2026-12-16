@@ -11,7 +11,7 @@
 <rect width="916" height="218" fill="#151514"/>
 <rect x=".5" y=".5" width="915" height="217" fill="none" stroke="#e5e1d8" stroke-opacity=".22"/>
 <rect width="916" height="3" fill="#e8b04b"/>
-<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.6" fill="#e5e1d8" fill-opacity=".92">CONTRIBUTIONS / 174 IN 12 MONTHS</text>
+<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.6" fill="#e5e1d8" fill-opacity=".92">CONTRIBUTIONS / 175 IN 12 MONTHS</text>
 <rect x="46" y="62" width="13" height="13" fill="#1e1a16" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
 <rect x="46" y="78" width="13" height="13" fill="#1e1a16" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
 <rect x="46" y="94" width="13" height="13" fill="#1e1a16" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
@@ -391,7 +391,7 @@
 <rect x="878" y="62" width="13" height="13" fill="#8a6a2c" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
 <rect x="878" y="78" width="13" height="13" fill="#4a3f2c" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
 <rect x="878" y="94" width="13" height="13" fill="#1e1a16" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
-<rect x="878" y="110" width="13" height="13" fill="#1e1a16" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
+<rect x="878" y="110" width="13" height="13" fill="#4a3f2c" stroke="#e5e1d8" stroke-opacity=".07" stroke-width="1"/>
 <text x="10" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#e5e1d8" fill-opacity=".45">MON</text>
 <text x="10" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#e5e1d8" fill-opacity=".45">WED</text>
 <text x="10" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#e5e1d8" fill-opacity=".45">FRI</text>
